@@ -241,9 +241,14 @@ html.has-announce .hero { padding-top: 200px; }
   (function(){
     var bar = document.getElementById('announce-bar');
     var now = new Date();
-    if (now >= new Date('2026-12-07T15:00:00-05:00')) {
-      /* Richmond pre-orders closed: nothing left to announce. */
+    if (now >= new Date('2026-12-11T15:00:00-05:00')) {
+      /* Elf Box orders closed: nothing left to announce. */
       bar.parentNode.removeChild(bar);
+    } else if (now >= new Date('2026-12-07T15:00:00-05:00')) {
+      /* Campus drops closed; the Elf Box runs until Fri 12/11 3 PM. */
+      bar.href = '/elf-box/';
+      bar.innerHTML = '\uD83E\uDDDD <strong>A Sprinkle of Elf Magic Box.</strong> <span class="announce-detail">Elf baking outfit, sprinkles, and four cupcakes. Pick up Sun 12/13. </span>Order now <span class="announce-arrow">&rarr;</span>';
+      document.documentElement.classList.add('has-announce');
     } else {
       if (now < new Date('2026-11-09T00:00:00-05:00')) {
         /* Workshop first while its seats are open; the December drops take over on 11/9. */
@@ -412,10 +417,10 @@ html.has-announce .hero { padding-top: 200px; }
         <a href="/campus/" class="order-cta-primary">See the Campus Drops →</a>
       </div>
       <div class="order-col">
-        <p class="section-label">Workshops</p>
-        <h2 class="section-heading">Let them frost it</h2>
-        <p>A two-hour cupcake and cake pop decorating workshop for kids ages 8 to 12 at the Harpers Mill Clubhouse on Sunday, November 8. Cupcakes, cake pops, an apron to keep, and all the sprinkles. Ten spots.</p>
-        <a href="/workshops/" class="order-cta-primary">See the Workshop →</a>
+        <p class="section-label">Holiday Box</p>
+        <h2 class="section-heading">One elf night, done for you</h2>
+        <p>A Sprinkle of Elf Magic Box: a chef hat, apron, rolling pin, and cutting board for your elf, a bag of red and green sprinkles, and four scratch-made cupcakes for the kids to find. $30. Pick up Sunday, December 13 at the Harpers Mill or RounTrey clubhouse. Small batch.</p>
+        <a href="/elf-box/" class="order-cta-primary">See the Elf Box →</a>
       </div>
       <div class="order-col">
         <p class="section-label">Custom Orders</p>
@@ -515,9 +520,20 @@ html.has-announce .hero { padding-top: 200px; }
               <div class="market-card-time">Pre-orders open &middot; hand-off 6:00 - 7:00 PM</div>
             </div>
           </a>
+          <a href="/elf-box/" class="market-card">
+            <div class="market-card-date">
+              <span class="market-card-day">SUN</span>
+              <span class="market-card-num">13</span>
+              <span class="market-card-month">DEC</span>
+            </div>
+            <div class="market-card-details">
+              <div class="market-card-name">Elf Magic Box Clubhouse Pick-Up</div>
+              <div class="market-card-time">Pre-orders open &middot; Harpers Mill 12 - 1 PM &middot; RounTrey 2 - 3 PM</div>
+            </div>
+          </a>
         </div>
         <p class="market-schedule-note">Pre-orders open the Sunday before each market date.</p>
-        <p class="market-schedule-note">No upcoming market dates at Chester Village Farmers Market or Harpers Mill right now. <a href="#contact" style="color: var(--pink-hover); font-weight: 500;">Reach out</a> for a custom order and delivery.</p>
+        <p class="market-schedule-note">No upcoming market dates at Chester Village Farmers Market right now. <a href="#contact" style="color: var(--pink-hover); font-weight: 500;">Reach out</a> for a custom order and delivery.</p>
       </div>
 
       <div class="social-links">
