@@ -254,11 +254,11 @@ html.has-announce .hero { padding-top: 200px; }
         /* Workshop first while its seats are open; the December drops take over on 11/9. */
         bar.href = '/workshops/';
         bar.innerHTML = '\uD83E\uDDC1 <strong>Kids\' decorating workshop, Sun 11/8.</strong> <span class="announce-detail">Harpers Mill Clubhouse, ages 8 to 12, 10 spots. </span>Reserve a spot <span class="announce-arrow">&rarr;</span>';
-      } else if (now >= new Date('2026-12-03T15:00:00-05:00') && now < new Date('2026-12-04T15:00:00-05:00')) {
+      } else if (now >= new Date('2026-12-03T15:00:00-05:00') && now < new Date('2026-12-03T19:00:00-05:00')) {
         /* Lynchburg closed Thu 12/3 3 PM; Blacksburg and Richmond still open. */
         bar.innerHTML = '\uD83C\uDF93 <strong>Finals week Campus Drops are open.</strong> <span class="announce-detail">Blacksburg Sun 12/6, Richmond Wed 12/9. </span>Order now <span class="announce-arrow">&rarr;</span>';
-      } else if (now >= new Date('2026-12-04T15:00:00-05:00')) {
-        /* Blacksburg closed Fri 12/4 3 PM; Richmond still open until Mon 12/7 3 PM. */
+      } else if (now >= new Date('2026-12-03T19:00:00-05:00')) {
+        /* Blacksburg closed early Thu 12/3 7 PM; Richmond still open until Mon 12/7 3 PM. */
         bar.href = '/campus/richmond/';
         bar.innerHTML = '\uD83C\uDF93 <strong>Finals week Campus Drop pre-orders are open.</strong> <span class="announce-detail">Richmond area, Wed 12/9. </span>Order now <span class="announce-arrow">&rarr;</span>';
       }
@@ -413,7 +413,7 @@ html.has-announce .hero { padding-top: 200px; }
       <div class="order-col">
         <p class="section-label">Campus Drops</p>
         <h2 class="section-heading">Missing your student?</h2>
-        <p>We hand-deliver boxes of scratch-made cupcakes to college students on campus. Pre-orders are open now for our end-of-semester drops: Liberty University in Lynchburg (Saturday, December 5, delivered to the dorm), Blacksburg (Sunday, December 6), and the University of Richmond area (Wednesday, December 9).</p>
+        <p>We hand-deliver boxes of scratch-made cupcakes to college students on campus. Pre-orders are open until Monday, December 7 at 3:00 PM for our University of Richmond area drop (Wednesday, December 9). The Lynchburg and Blacksburg drops are full for this round.</p>
         <a href="/campus/" class="order-cta-primary">See the Campus Drops →</a>
       </div>
       <div class="order-col">
@@ -495,7 +495,7 @@ html.has-announce .hero { padding-top: 200px; }
             </div>
             <div class="market-card-details">
               <div class="market-card-name">Lynchburg Campus Drop (Liberty, Dorm Delivery)</div>
-              <div class="market-card-time">Pre-orders open &middot; hand-off 12:00 - 1:00 PM</div>
+              <div class="market-card-time">Pre-orders closed &middot; hand-off 12:00 - 1:00 PM</div>
             </div>
           </a>
           <a href="/campus/blacksburg/" class="market-card">
@@ -506,7 +506,7 @@ html.has-announce .hero { padding-top: 200px; }
             </div>
             <div class="market-card-details">
               <div class="market-card-name">Blacksburg Campus Drop (Finals Week)</div>
-              <div class="market-card-time">Pre-orders open &middot; hand-off 2:00 - 3:00 PM</div>
+              <div class="market-card-time">Pre-orders closed &middot; hand-off 2:00 - 3:00 PM</div>
             </div>
           </a>
           <a href="/campus/richmond/" class="market-card">

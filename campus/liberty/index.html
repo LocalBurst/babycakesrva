@@ -422,6 +422,24 @@ a { text-decoration: none; color: inherit; }
 </footer>
 
 <script>
+/* ---- ORDERS_CLOSED: pre-orders for this drop are closed. Every Square link becomes a dead button. ---- */
+var ORDERS_CLOSED = true;
+(function () {
+  if (!ORDERS_CLOSED) return;
+  var style = document.createElement('style');
+  style.textContent = '.is-closed { background: var(--warm-gray-light) !important; color: var(--white) !important; cursor: default; pointer-events: none; transform: none !important; box-shadow: none !important; }';
+  document.head.appendChild(style);
+  document.querySelectorAll('a[href*="square.site"]').forEach(function (a) {
+    a.textContent = 'Pre-Orders Closed';
+    a.removeAttribute('href');
+    a.removeAttribute('target');
+    a.classList.add('is-closed');
+  });
+  var fp = document.querySelector('.hero-fineprint');
+  if (fp) fp.textContent = 'Pre-orders for the December 5 drop are closed. Thank you! Hand-off is Saturday, December 5, 12:00-1:00 PM, right outside your student\'s residence hall.';
+})();
+</script>
+<script>
 window.addEventListener('scroll', () => {
   document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 20);
 });
