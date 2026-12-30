@@ -426,7 +426,7 @@ a { text-decoration: none; color: inherit; }
 <script>
 /* ---- ORDERS_CLOSED: true turns every Square link into a dead button. PRE_OPEN picks the wording:
    true = this drop has not opened yet, false = the cutoff has passed.
-   To open the Feb 13 drop: ORDERS_CLOSED = false. After the cutoff: ORDERS_CLOSED = true, PRE_OPEN = false. ---- */
+   To open the Feb 13 drop (Sun Jan 17): ORDERS_CLOSED = false. After the cutoff: ORDERS_CLOSED = true, PRE_OPEN = false. ---- */
 var ORDERS_CLOSED = true;
 var PRE_OPEN = true;
 (function () {
@@ -435,13 +435,13 @@ var PRE_OPEN = true;
   style.textContent = '.is-closed { background: var(--warm-gray-light) !important; color: var(--white) !important; cursor: default; pointer-events: none; transform: none !important; box-shadow: none !important; } .order-tip { display: none; }';
   document.head.appendChild(style);
   document.querySelectorAll('a[href*="square.site"]').forEach(function (a) {
-    a.textContent = PRE_OPEN ? 'Pre-Orders Open Soon' : 'Pre-Orders Closed';
+    a.textContent = PRE_OPEN ? 'Pre-Orders Open Jan 17' : 'Pre-Orders Closed';
     a.removeAttribute('href');
     a.removeAttribute('target');
     a.classList.add('is-closed');
   });
   var fp = document.querySelector('.hero-fineprint');
-  if (fp) fp.textContent = PRE_OPEN ? 'Pre-orders open soon. Hand-off is Saturday, February 13, 2:00-3:00 PM, and orders close Thursday, February 11 at 2:00 PM.' : 'Pre-orders for the February 13 drop are closed. Thank you, Hokie families! Hand-off is Saturday, February 13, 2:00-3:00 PM.';
+  if (fp) fp.textContent = PRE_OPEN ? 'Pre-orders open Sunday, January 17. Hand-off is Saturday, February 13, 2:00-3:00 PM, and orders close Thursday, February 11 at 2:00 PM.' : 'Pre-orders for the February 13 drop are closed. Thank you, Hokie families! Hand-off is Saturday, February 13, 2:00-3:00 PM.';
 })();
 </script>
 <script>
