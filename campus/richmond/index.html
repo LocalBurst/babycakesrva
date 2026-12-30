@@ -424,6 +424,26 @@ a { text-decoration: none; color: inherit; }
 </footer>
 
 <script>
+/* ---- ORDERS_CLOSED: pre-orders for this drop are closed. Every Square link becomes a dead button. ---- */
+var ORDERS_CLOSED = true;
+(function () {
+  if (!ORDERS_CLOSED) return;
+  var style = document.createElement('style');
+  style.textContent = '.is-closed { background: var(--warm-gray-light) !important; color: var(--white) !important; cursor: default; pointer-events: none; transform: none !important; box-shadow: none !important; } .order-tip { display: none; }';
+  document.head.appendChild(style);
+  document.querySelectorAll('a[href*="square.site"]').forEach(function (a) {
+    a.textContent = 'Pre-Orders Closed';
+    a.removeAttribute('href');
+    a.removeAttribute('target');
+    a.classList.add('is-closed');
+  });
+  var fp = document.querySelector('.hero-fineprint');
+  if (fp) fp.textContent = 'The December 9 drop is closed. Thank you, Richmond families!';
+  var fs = document.querySelector('.final-cta .section-subtitle');
+  if (fs) fs.textContent = 'The December 9 drop is closed. Follow @babycakesrva to hear about the next one first.';
+})();
+</script>
+<script>
 window.addEventListener('scroll', () => {
   document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 20);
 });

@@ -211,7 +211,7 @@ a { text-decoration: none; color: inherit; }
   <div class="hero-content container">
     <p class="hero-kicker">Holiday Box &middot; Clubhouse Pick-Up Sunday 12/13</p>
     <h1>One elf night, <em>done for you.</em></h1>
-    <p class="hero-tagline">A Sprinkle of Elf Magic Box: your elf shows up in a chef hat and apron with a rolling pin and cutting board, sprinkles spilled across the counter, and four scratch-made cupcakes "baked" overnight for the kids to find. Two vanilla, two chocolate, homemade buttercream in red and green. <strong>$30, pick up Sunday, December 13</strong> at the Harpers Mill Clubhouse or the RounTrey Clubhouse. Small batch, so order early.</p>
+    <p class="hero-tagline">A Sprinkle of Elf Magic Box: your elf shows up in a chef hat and apron with a rolling pin and cutting board, sprinkles spilled across the counter, and four scratch-made cupcakes "baked" overnight for the kids to find. Two vanilla, two chocolate, homemade buttercream in red and green. <strong>$30, pick up Sunday, December 13</strong> at the Harpers Mill Clubhouse or the RounTrey Clubhouse. Small batch.</p>
     <a href="https://babycakes-llc.square.site/product/a-sprinkle-of-elf-magic-box-sun-12-13-clubhouse-pick-up/W7K7X7326ANY2JYPSHUKMT3Z" target="_blank" rel="noopener" class="hero-cta js-cta">Order the Elf Box &middot; $30</a>
     <p class="hero-fineprint js-fineprint">Harpers Mill Clubhouse 12:00-1:00 PM or RounTrey Clubhouse 2:00-3:00 PM &middot; Small batch, limited quantity &middot; Orders close Friday 12/11 at 3:00 PM</p>
     <img class="hero-box-photo" src="/assets/elf-box.jpg" alt="A Sprinkle of Elf Magic Box: an elf-sized chef hat, apron, rolling pin, and cutting board, a bag of red and green sprinkles, and four red and green cupcakes">
@@ -383,7 +383,7 @@ a { text-decoration: none; color: inherit; }
 
 <script>
 /* ---- Elf Box status. ORDERS_CLOSED flips every CTA to a dead button once the order window shuts (Fri 12/11 3 PM) or the batch sells out. ---- */
-var ORDERS_CLOSED = false;
+var ORDERS_CLOSED = true;
 
 (function () {
   if (ORDERS_CLOSED) {
@@ -392,7 +392,7 @@ var ORDERS_CLOSED = false;
       a.removeAttribute('href');
       a.classList.add('is-soldout');
     });
-    document.querySelectorAll('.js-fineprint').forEach(function (p) { p.textContent = 'Orders for this batch are closed. Thank you! Pick-up is Sunday 12/13: Harpers Mill Clubhouse 12 to 1 PM, RounTrey Clubhouse 2 to 3 PM.'; });
+    document.querySelectorAll('.js-fineprint').forEach(function (p) { p.textContent = 'Orders for this batch are closed. Thank you! Pick-up was Sunday, December 13.'; });
     document.querySelectorAll('.js-final-sub').forEach(function (p) { p.textContent = 'This batch is spoken for. Reach out on the main site about a custom order.'; });
   }
 })();

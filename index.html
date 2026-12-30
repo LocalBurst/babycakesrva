@@ -234,34 +234,16 @@ html.has-announce .hero { padding-top: 200px; }
 
 <!-- NAV -->
 <nav class="nav" id="nav">
-  <a class="announce-bar" id="announce-bar" href="/campus/">
-    🎓 <strong>Finals week Campus Drops are open.</strong> <span class="announce-detail">Lynchburg Sat 12/5, Blacksburg Sun 12/6, Richmond Wed 12/9. </span>Order now <span class="announce-arrow">&rarr;</span>
+  <a class="announce-bar" id="announce-bar" href="/campus/blacksburg/">
+    🎓 <strong>Next Campus Drop: Blacksburg, Sat 2/13.</strong> <span class="announce-detail">Just in time for Valentine's Day. </span>See details <span class="announce-arrow">&rarr;</span>
   </a>
   <script>
   (function(){
     var bar = document.getElementById('announce-bar');
-    var now = new Date();
-    if (now >= new Date('2026-12-11T15:00:00-05:00')) {
-      /* Elf Box orders closed: nothing left to announce. */
+    if (new Date() >= new Date('2027-02-11T14:00:00-05:00')) {
+      /* Blacksburg orders closed: nothing left to announce. */
       bar.parentNode.removeChild(bar);
-    } else if (now >= new Date('2026-12-07T15:00:00-05:00')) {
-      /* Campus drops closed; the Elf Box runs until Fri 12/11 3 PM. */
-      bar.href = '/elf-box/';
-      bar.innerHTML = '\uD83E\uDDDD <strong>A Sprinkle of Elf Magic Box.</strong> <span class="announce-detail">Elf baking outfit, sprinkles, and four cupcakes. Pick up Sun 12/13. </span>Order now <span class="announce-arrow">&rarr;</span>';
-      document.documentElement.classList.add('has-announce');
     } else {
-      if (now < new Date('2026-11-09T00:00:00-05:00')) {
-        /* Workshop first while its seats are open; the December drops take over on 11/9. */
-        bar.href = '/workshops/';
-        bar.innerHTML = '\uD83E\uDDC1 <strong>Kids\' decorating workshop, Sun 11/8.</strong> <span class="announce-detail">Harpers Mill Clubhouse, ages 8 to 12, 10 spots. </span>Reserve a spot <span class="announce-arrow">&rarr;</span>';
-      } else if (now >= new Date('2026-12-03T15:00:00-05:00') && now < new Date('2026-12-04T15:00:00-05:00')) {
-        /* Lynchburg closed Thu 12/3 3 PM; Blacksburg and Richmond still open. */
-        bar.innerHTML = '\uD83C\uDF93 <strong>Finals week Campus Drops are open.</strong> <span class="announce-detail">Blacksburg Sun 12/6, Richmond Wed 12/9. </span>Order now <span class="announce-arrow">&rarr;</span>';
-      } else if (now >= new Date('2026-12-04T15:00:00-05:00')) {
-        /* Blacksburg closed Fri 12/4 3 PM; Richmond still open until Mon 12/7 3 PM. */
-        bar.href = '/campus/richmond/';
-        bar.innerHTML = '\uD83C\uDF93 <strong>Finals week Campus Drop pre-orders are open.</strong> <span class="announce-detail">Richmond area, Wed 12/9. </span>Order now <span class="announce-arrow">&rarr;</span>';
-      }
       document.documentElement.classList.add('has-announce');
     }
   })();
@@ -413,14 +395,14 @@ html.has-announce .hero { padding-top: 200px; }
       <div class="order-col">
         <p class="section-label">Campus Drops</p>
         <h2 class="section-heading">Missing your student?</h2>
-        <p>We hand-deliver boxes of scratch-made cupcakes to college students on campus. Pre-orders are open until Monday, December 7 at 3:00 PM for our University of Richmond area drop (Wednesday, December 9). The Lynchburg and Blacksburg drops are full for this round.</p>
+        <p>We hand-deliver boxes of scratch-made cupcakes to college students on campus. Next up is Blacksburg on Saturday, February 13, just in time for Valentine's Day. Pre-orders open soon and close Thursday, February 11 at 2:00 PM.</p>
         <a href="/campus/" class="order-cta-primary">See the Campus Drops →</a>
       </div>
       <div class="order-col">
         <p class="section-label">Holiday Box</p>
         <h2 class="section-heading">One elf night, done for you</h2>
-        <p>A Sprinkle of Elf Magic Box: a chef hat, apron, rolling pin, and cutting board for your elf, a bag of red and green sprinkles, and four scratch-made cupcakes for the kids to find. $30. Pick up Sunday, December 13 at the Harpers Mill or RounTrey clubhouse. Small batch.</p>
-        <a href="/elf-box/" class="order-cta-primary">See the Elf Box →</a>
+        <p>A Sprinkle of Elf Magic Box: a chef hat, apron, rolling pin, and cutting board for your elf, a bag of red and green sprinkles, and four scratch-made cupcakes for the kids to find. Orders for this batch are closed. Thank you!</p>
+        <a href="/elf-box/" class="order-cta-secondary">See the Elf Box</a>
       </div>
       <div class="order-col">
         <p class="section-label">Custom Orders</p>
@@ -487,48 +469,15 @@ html.has-announce .hero { padding-top: 200px; }
       <div class="market-schedule">
         <p class="market-schedule-heading">Next Up</p>
         <div class="market-cards">
-          <a href="/campus/liberty/" class="market-card">
-            <div class="market-card-date">
-              <span class="market-card-day">SAT</span>
-              <span class="market-card-num">5</span>
-              <span class="market-card-month">DEC</span>
-            </div>
-            <div class="market-card-details">
-              <div class="market-card-name">Lynchburg Campus Drop (Liberty, Dorm Delivery)</div>
-              <div class="market-card-time">Pre-orders closed &middot; hand-off 12:00 - 1:00 PM</div>
-            </div>
-          </a>
           <a href="/campus/blacksburg/" class="market-card">
             <div class="market-card-date">
-              <span class="market-card-day">SUN</span>
-              <span class="market-card-num">6</span>
-              <span class="market-card-month">DEC</span>
-            </div>
-            <div class="market-card-details">
-              <div class="market-card-name">Blacksburg Campus Drop (Finals Week)</div>
-              <div class="market-card-time">Pre-orders closed &middot; hand-off 2:00 - 3:00 PM</div>
-            </div>
-          </a>
-          <a href="/campus/richmond/" class="market-card">
-            <div class="market-card-date">
-              <span class="market-card-day">WED</span>
-              <span class="market-card-num">9</span>
-              <span class="market-card-month">DEC</span>
-            </div>
-            <div class="market-card-details">
-              <div class="market-card-name">Richmond Campus Drop (UofR Area, Finals Week)</div>
-              <div class="market-card-time">Pre-orders open &middot; hand-off 6:00 - 7:00 PM</div>
-            </div>
-          </a>
-          <a href="/elf-box/" class="market-card">
-            <div class="market-card-date">
-              <span class="market-card-day">SUN</span>
+              <span class="market-card-day">SAT</span>
               <span class="market-card-num">13</span>
-              <span class="market-card-month">DEC</span>
+              <span class="market-card-month">FEB</span>
             </div>
             <div class="market-card-details">
-              <div class="market-card-name">Elf Magic Box Clubhouse Pick-Up</div>
-              <div class="market-card-time">Pre-orders open &middot; Harpers Mill 12 - 1 PM &middot; RounTrey 2 - 3 PM</div>
+              <div class="market-card-name">Blacksburg Campus Drop (Valentine's Weekend)</div>
+              <div class="market-card-time">Pre-orders open soon &middot; hand-off 2:00 - 3:00 PM</div>
             </div>
           </a>
         </div>
