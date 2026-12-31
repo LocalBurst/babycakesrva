@@ -244,6 +244,11 @@ html.has-announce .hero { padding-top: 200px; }
       /* Blacksburg orders closed: nothing left to announce. */
       bar.parentNode.removeChild(bar);
     } else {
+      if (new Date() < new Date('2027-01-17T00:00:00-05:00')) {
+        /* Kids' workshop first; the Blacksburg drop takes over on 1/17. */
+        bar.href = '/workshops/';
+        bar.innerHTML = '\uD83E\uDDC1 <strong>Kids\' decorating workshop, Sun 1/24.</strong> <span class="announce-detail">Harpers Mill Clubhouse, ages 8 to 12, 10 spots. </span>Reserve a spot <span class="announce-arrow">&rarr;</span>';
+      }
       document.documentElement.classList.add('has-announce');
     }
   })();
